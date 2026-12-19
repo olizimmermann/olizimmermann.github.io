@@ -55,7 +55,7 @@
       "https://github.com/olizimmermann",
       "https://www.credly.com/users/zimmermann/badges/credly"
     ],
-    "knowsAbout": ["SecOps Automation", "Incident Response", "Threat Hunting", "Detection Engineering", "SIEM", "SOAR", "Cloud Security", "Penetration Testing", "Phishing Infrastructure", "DORA", "Python"],
+    "knowsAbout": ["SecOps Automation", "Incident Response", "Threat Hunting", "Detection Engineering", "SIEM", "SOAR", "Cloud Security", "Penetration Testing", "Phishing Infrastructure", "Honeypots", "Deception Technology", "DORA", "Python"],
     "hasCredential": [
       { "@type": "EducationalOccupationalCredential", "name": "Certified Information Systems Security Professional (CISSP)", "credentialCategory": "certification", "recognizedBy": { "@type": "Organization", "name": "ISC2" } },
       { "@type": "EducationalOccupationalCredential", "name": "GIAC Cloud Penetration Tester (GCPN)", "credentialCategory": "certification", "recognizedBy": { "@type": "Organization", "name": "GIAC" } },
@@ -409,7 +409,7 @@
     /* PROJECTS */
     .projects-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-columns: 1fr 1fr;
       gap: 1.5rem;
     }
 
@@ -707,9 +707,18 @@
         <div class="section-line"></div>
       </div>
 
-      <p class="job-desc research-intro">Outside of work, I research phishing infrastructure and phishing-as-a-service attribution, and publish open-source security tooling. I also do bug bounty and coordinated vulnerability disclosure.</p>
+      <p class="job-desc research-intro">Outside of work, I research phishing infrastructure and phishing-as-a-service attribution, run a honeypot fleet that studies AI-driven attacks, and publish open-source security tooling. I also do bug bounty and coordinated vulnerability disclosure.</p>
 
       <div class="projects-grid">
+        <a href="https://decoyra.net" target="_blank" rel="noopener" class="project-card">
+          <div class="project-name">Decoyra</div>
+          <p class="project-desc">Global honeypot fleet that tells AI agents apart from scripts and humans. Decoys mimic web, SSH, databases, RDP, VPN gateways and AI model servers; attacks are clustered, mapped to CVEs and MITRE ATT&amp;CK, and published as an open threat feed (block lists, STIX/MISP, Suricata rules).</p>
+          <div class="project-meta">
+            <span class="project-tag">Honeypot Research · Live</span>
+            <span class="project-url">decoyra.net</span>
+          </div>
+        </a>
+
         <a href="https://github.com/olizimmermann/s3dns" target="_blank" rel="noopener" class="project-card">
           <div class="project-name">s3dns</div>
           <p class="project-desc">A passive DNS server that detects exposed cloud storage buckets across AWS, GCP, and Azure by following CNAMEs and matching patterns in live DNS traffic.</p>
